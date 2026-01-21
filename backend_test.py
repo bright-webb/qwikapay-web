@@ -81,7 +81,7 @@ class WillPayAPITester:
         
         # Generate unique test user
         timestamp = int(time.time())
-        test_email = f"test_user_{timestamp}@willpay.test"
+        test_email = f"test_user_{timestamp}@example.com"
         test_password = "TestPass123!"
         
         # Test registration
