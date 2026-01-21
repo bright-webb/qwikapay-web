@@ -1,16 +1,172 @@
 {
   "summary": {
-    "tests_run": 1,
-    "tests_passed": 0,
-    "success_rate": 0.0,
-    "timestamp": "2026-01-21T04:20:46.294804"
+    "tests_run": 27,
+    "tests_passed": 26,
+    "success_rate": 96.29629629629629,
+    "timestamp": "2026-01-21T04:20:56.791097"
   },
   "results": [
     {
       "test": "User Registration",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:55.588509"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:55.841266"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:55.880245"
+    },
+    {
+      "test": "Create Payment",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:55.925823"
+    },
+    {
+      "test": "Get Payment by ID",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:55.959862"
+    },
+    {
+      "test": "Get All Payments",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:55.992483"
+    },
+    {
+      "test": "Complete Payment",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.044999"
+    },
+    {
+      "test": "Get Dashboard Stats",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.087377"
+    },
+    {
+      "test": "Get Transactions",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.124336"
+    },
+    {
+      "test": "Get Merchant Profile",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.161564"
+    },
+    {
+      "test": "Update Merchant Profile",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.193749"
+    },
+    {
+      "test": "Get Merchant Balance",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.227422"
+    },
+    {
+      "test": "Get API Keys",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.264246"
+    },
+    {
+      "test": "Create API Key",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.319075"
+    },
+    {
+      "test": "Delete API Key",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.352408"
+    },
+    {
+      "test": "Get Webhooks",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.383853"
+    },
+    {
+      "test": "Create Webhook",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.426830"
+    },
+    {
+      "test": "Delete Webhook",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.469659"
+    },
+    {
+      "test": "Test Webhook",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.499810"
+    },
+    {
+      "test": "Get Notifications",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.529598"
+    },
+    {
+      "test": "Mark Notification Read",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.567549"
+    },
+    {
+      "test": "Mark All Notifications Read",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.597495"
+    },
+    {
+      "test": "Get Payouts",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.633027"
+    },
+    {
+      "test": "Create Payout (may fail - insufficient balance)",
       "success": false,
-      "details": "Status: 422, Error: [{'type': 'value_error', 'loc': ['body', 'email'], 'msg': 'value is not a valid email address: The part after the @-sign is a special-use or reserved name that cannot be used with email.', 'input': 'test_user_1768969246@willpay.test', 'ctx': {'reason': 'The part after the @-sign is a special-use or reserved name that cannot be used with email.'}}]",
-      "timestamp": "2026-01-21T04:20:46.294183"
+      "details": "Status: 200, Error: Unknown error",
+      "timestamp": "2026-01-21T04:20:56.680406"
+    },
+    {
+      "test": "API Root",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.709072"
+    },
+    {
+      "test": "Create Status Check",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.756734"
+    },
+    {
+      "test": "Get Status Checks",
+      "success": true,
+      "details": "Status: 200",
+      "timestamp": "2026-01-21T04:20:56.790390"
     }
   ]
 }
