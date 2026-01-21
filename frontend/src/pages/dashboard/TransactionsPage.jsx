@@ -5,10 +5,10 @@ import {
   Loader2,
   Search
 } from 'lucide-react';
-import { Input } from '../components/ui/input';
-import { DashboardLayout } from '../components/layout/DashboardLayout';
-import { transactionsAPI } from '../lib/api';
-import { formatCurrency, formatDateTime, getStatusColor } from '../lib/utils';
+import { Input } from '../../components/ui/input';
+import { DashboardLayout } from '../../components/layout/DashboardLayout';
+import { transactionsAPI } from '../../lib/api';
+import { formatCurrency, formatDateTime, getStatusColor } from '../../lib/utils';
 import { toast } from 'sonner';
 
 export const TransactionsPage = () => {

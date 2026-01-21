@@ -8,17 +8,17 @@ import {
   CheckCircle,
   XCircle
 } from 'lucide-react';
-import { Button } from '../components/ui/button';
-import { Input } from '../components/ui/input';
-import { Label } from '../components/ui/label';
-import { Checkbox } from '../components/ui/checkbox';
+import { Button } from '../../components/ui/button';
+import { Input } from '../../components/ui/input';
+import { Label } from '../../components/ui/label';
+import { Checkbox } from '../../components/ui/checkbox';
 import {
   Dialog,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from '../components/ui/dialog';
+} from '../../components/ui/dialog';
 import {
   AlertDialog,
   AlertDialogAction,
@@ -28,10 +28,10 @@ import {
   AlertDialogFooter,
   AlertDialogHeader,
   AlertDialogTitle,
-} from '../components/ui/alert-dialog';
-import { DashboardLayout } from '../components/layout/DashboardLayout';
-import { webhooksAPI } from '../lib/api';
-import { formatDateTime } from '../lib/utils';
+} from '../../components/ui/alert-dialog';
+import { DashboardLayout } from '../../components/layout/DashboardLayout';
+import { webhooksAPI } from '../../lib/api';
+import { formatDateTime } from '../../lib/utils';
 import { toast } from 'sonner';
 
 const WEBHOOK_EVENTS = [

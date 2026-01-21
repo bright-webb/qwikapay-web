@@ -10,26 +10,26 @@ import {
   CheckCircle
 } from 'lucide-react';
 import { QRCodeSVG } from 'qrcode.react';
-import { Button } from '../components/ui/button';
-import { Input } from '../components/ui/input';
-import { Label } from '../components/ui/label';
+import { Button } from '../../components/ui/button';
+import { Input } from '../../components/ui/input';
+import { Label } from '../../components/ui/label';
 import {
   Dialog,
   DialogContent,
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from '../components/ui/dialog';
+} from '../../components/ui/dialog';
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from '../components/ui/select';
-import { DashboardLayout } from '../components/layout/DashboardLayout';
-import { paymentsAPI } from '../lib/api';
-import { formatCurrency, formatDateTime, getStatusColor, calculateTimeRemaining } from '../lib/utils';
+} from '../../components/ui/select';
+import { DashboardLayout } from '../../components/layout/DashboardLayout';
+import { paymentsAPI } from '../../lib/api';
+import { formatCurrency, formatDateTime, getStatusColor, calculateTimeRemaining } from '../../lib/utils';
 import { toast } from 'sonner';
 
 export const PaymentsPage = () => {

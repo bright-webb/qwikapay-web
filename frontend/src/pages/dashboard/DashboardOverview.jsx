@@ -8,10 +8,10 @@ import {
   ArrowRight,
   Plus
 } from 'lucide-react';
-import { Button } from '../components/ui/button';
-import { DashboardLayout } from '../components/layout/DashboardLayout';
-import { dashboardAPI, paymentsAPI, transactionsAPI } from '../lib/api';
-import { formatCurrency, formatRelativeTime, getStatusColor } from '../lib/utils';
+import { Button } from '../../components/ui/button';
+import { DashboardLayout } from '../../components/layout/DashboardLayout';
+import { dashboardAPI, paymentsAPI, transactionsAPI } from '../../lib/api';
+import { formatCurrency, formatRelativeTime, getStatusColor } from '../../lib/utils';
 import { toast } from 'sonner';
 
 export const DashboardOverview = () => {
