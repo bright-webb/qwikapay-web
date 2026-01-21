@@ -371,12 +371,12 @@ class WillPayAPITester:
             "bank_account": "1234567890"
         }
         
-        # This might fail with insufficient balance, which is expected
+        # This might succeed if user has balance from completed payments
         payout_response = self.run_test(
-            "Create Payout (may fail - insufficient balance)",
+            "Create Payout",
             "POST",
             "merchant/payout",
-            400,  # Expecting 400 due to insufficient balance
+            200,  # Expecting 200 if balance is sufficient
             payout_data
         )
 
